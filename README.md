@@ -1,4 +1,4 @@
-Trending Movies Over the Years
+**Trending Movies Over the Years**
 
 A data collection project focused on exploring movie-related information through API integration and Python-based data processing.
 
